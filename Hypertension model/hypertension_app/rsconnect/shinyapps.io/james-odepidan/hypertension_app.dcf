@@ -1,0 +1,11 @@
+name: hypertension_app
+title:
+username: james-odepidan
+account: james-odepidan
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18577840
+appGuid:
+bundleId: 12899645
+url: https://james-odepidan.shinyapps.io/hypertension_app/
+version: 1
